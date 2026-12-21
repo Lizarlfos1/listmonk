@@ -27,6 +27,12 @@ export const TRIGGER_CONDITIONS = [
     describe: 'triggers.stalledDescribe',
     needsDelay: true,
   },
+  {
+    id: 'stalled_before',
+    i18n: 'triggers.stalledBefore',
+    describe: 'triggers.stalledBeforeDescribe',
+    needsDelay: true,
+  },
 ];
 
 const byID = new Map(TRIGGER_CONDITIONS.map((c) => [c.id, c]));

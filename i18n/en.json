@@ -941,6 +941,8 @@
     "triggers.stalled": "Stalls at this stage",
     "triggers.stalledDescribe": "Is still here {days} day later | Is still here {days} days later",
     "triggers.stalledAudience": "Everyone still at this stage after the wait who can still be mailed",
+    "triggers.stalledBefore": "Was already stuck here (backlog)",
+    "triggers.stalledBeforeDescribe": "Stuck here {days} day or more before this was drafted, newest first, capped per day | Stuck here {days} days or more before this was drafted, newest first, capped per day",
     "outcomes.title": "Outcomes",
     "outcomes.windowDays": "Window (days)",
     "outcomes.observedNotCaused": "Observed after sending, not caused by it.",
